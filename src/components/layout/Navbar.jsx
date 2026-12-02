@@ -21,25 +21,25 @@ export default function Navbar() {
           }`}
         >
           <div
-            className={`flex items-center justify-between gap-4 rounded-2xl px-4 transition-all duration-300 sm:px-5 ${
+            className={`flex items-center justify-between gap-2 rounded-2xl px-3 transition-all duration-300 sm:gap-4 sm:px-5 ${
               scrolled
                 ? 'h-16 border border-edge bg-ink-900/85 shadow-[0_24px_60px_-32px_rgba(0,0,0,0.9)] backdrop-blur-xl'
                 : 'h-[4.5rem] border border-transparent'
             }`}
           >
-            <a href="#home" className="group flex items-center gap-3" aria-label={`${profile.name} — home`}>
-              <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-brand-400/40 bg-brand-400/10 font-display text-sm font-bold text-brand-300 transition-colors group-hover:bg-brand-400/20">
+            <a href="#home" className="group flex min-w-0 items-center gap-2 sm:gap-3" aria-label={`${profile.name} — home`}>
+              <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-brand-400/40 bg-brand-400/10 font-display text-sm font-bold text-brand-300 transition-colors group-hover:bg-brand-400/20">
                 {profile.initials}
               </span>
-              <span className="leading-tight">
-                <span className="block font-display text-[15px] font-bold tracking-wide text-white">
+              <span className="min-w-0 leading-tight">
+                <span className="block truncate font-display text-[13px] font-bold tracking-wide text-white sm:text-[15px]">
                   {profile.name}
                 </span>
                 <span className="hidden text-[11px] text-mist-500 sm:block">{profile.tagline}</span>
               </span>
             </a>
 
-            <nav aria-label="Primary" className="hidden items-center gap-1 lg:flex">
+            <nav aria-label="Primary" className="hidden items-center gap-1 xl:flex">
               {navLinks.map((link) => {
                 const id = link.href.slice(1)
                 const isActive = active === id
@@ -58,17 +58,22 @@ export default function Navbar() {
               })}
             </nav>
 
-            <div className="flex items-center gap-2">
-              <a href="#contact" className="btn-primary btn-sm hidden lg:inline-flex">
-                Let&apos;s Work Together
-                <ArrowUpRight size={15} strokeWidth={2.4} />
+            <div className="flex shrink-0 items-center gap-2">
+              <a href="#contact" className="inline-flex h-11 items-center justify-center rounded-full bg-brand-400 px-3 text-xs font-semibold text-ink-950 transition-colors hover:bg-brand-300 xl:hidden">
+                Let&apos;s Talk
               </a>
+              <div className="hidden xl:block">
+                <a href="#contact" className="btn-primary btn-sm">
+                  Let&apos;s Work Together
+                  <ArrowUpRight size={15} strokeWidth={2.4} />
+                </a>
+              </div>
               <button
                 type="button"
                 onClick={() => setOpen(true)}
                 aria-label="Open menu"
                 aria-expanded={open}
-                className="flex h-11 w-11 items-center justify-center rounded-xl border border-edge bg-white/[.03] text-mist-100 transition-colors hover:border-white/25 lg:hidden"
+                className="flex h-11 w-11 items-center justify-center rounded-xl border border-edge bg-white/[.03] text-mist-100 transition-colors hover:border-white/25 xl:hidden"
               >
                 <Menu size={19} />
               </button>
@@ -84,12 +89,12 @@ export default function Navbar() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.25 }}
-            className="fixed inset-0 z-[70] flex flex-col bg-ink-950/95 backdrop-blur-2xl lg:hidden"
+            className="fixed inset-0 z-[70] flex flex-col overflow-y-auto bg-ink-950/95 backdrop-blur-2xl xl:hidden"
             role="dialog"
             aria-modal="true"
             aria-label="Mobile navigation"
           >
-            <div className="container-x flex h-20 items-center justify-between">
+            <div className="container-x flex h-20 shrink-0 items-center justify-between">
               <span className="font-display text-lg font-bold text-white">{profile.name}</span>
               <button
                 type="button"
@@ -132,7 +137,7 @@ export default function Navbar() {
               className="container-x space-y-5 pb-10"
             >
               <a href="#contact" onClick={() => setOpen(false)} className="btn-primary w-full">
-                Let&apos;s Work Together
+                Let&apos;s Talk
                 <ArrowUpRight size={16} strokeWidth={2.4} />
               </a>
               <div className="flex items-center justify-center gap-3">

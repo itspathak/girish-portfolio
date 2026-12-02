@@ -1,14 +1,15 @@
 export const profile = {
   name: 'Girish Pathak',
   initials: 'GP',
-  role: 'Senior Web Designer & Frontend Developer',
-  tagline: 'Web Designer · Frontend Developer',
+  role: 'Full Stack Developer',
+  tagline: 'Full Stack Developer',
   email: 'pathakgirish239@gmail.com',
-  linkedin: 'https://linkedin.com/in/your-profile',
-  linkedinLabel: 'linkedin.com/in/your-profile',
-  github: 'https://github.com/your-username',
-  githubLabel: 'github.com/your-username',
-  resumeUrl: '#',
+  whatsappUrl: 'https://wa.me/917772001067',
+  linkedin: 'https://www.linkedin.com/in/girish-pathak-1b19331a9',
+  linkedinLabel: 'linkedin.com/in/girish-pathak-1b19331a9',
+  github: 'https://github.com/itspathak',
+  githubLabel: 'github.com/itspathak',
+  resumeUrl: `${import.meta.env.BASE_URL}Girish-Pathak-Resume.pdf`,
 }
 
 export const navLinks = [

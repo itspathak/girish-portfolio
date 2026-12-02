@@ -46,7 +46,7 @@ export default function Projects() {
             const reversed = i % 2 === 1
             return (
               <Reveal key={project.id}>
-                <article className="group grid items-center gap-10 lg:grid-cols-[1.08fr_1fr] lg:gap-14">
+                <article id={`project-${project.id}`} className="group grid scroll-mt-24 items-center gap-10 lg:grid-cols-[1.08fr_1fr] lg:gap-14">
                   <div className={reversed ? 'lg:order-2' : ''}>
                     <PreviewButton project={project} onOpen={() => setActiveId(project.id)} />
                   </div>

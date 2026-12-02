@@ -16,7 +16,7 @@ export default function Experience() {
             </span>
             <div>
               <p className="font-display text-lg font-bold text-white">
-                5+ Years in Web Design &amp; Frontend Development
+                6 Years in Web Development
               </p>
               <p className="mt-1 text-sm text-mist-500">
                 Presented as a progression of expertise — detailed employment history is available on request.

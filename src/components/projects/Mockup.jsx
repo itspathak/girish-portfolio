@@ -6,8 +6,12 @@ import WebAppMockup from '../visuals/WebAppMockup'
 import WebsiteMockup from '../visuals/WebsiteMockup'
 import ChargebackMockup from '../visuals/ChargebackMockup'
 import ParkingMockup from '../visuals/ParkingMockup'
+import ShopifyMobileMockup from '../visuals/ShopifyMobileMockup'
+import WebsiteAssistantMockup from '../visuals/WebsiteAssistantMockup'
 
 const registry = {
+  shopifyMobile: { component: ShopifyMobileMockup, title: 'Mobile storefront / Shopify integration' },
+  websiteAssistant: { component: WebsiteAssistantMockup, title: 'Website assistant / widget installation' },
   trading: { component: TradingMockup, title: 'chainforge.app / trader portal' },
   explorer: { component: ExplorerMockup, title: 'File Explorer — This PC › Projects' },
   aiExplorer: { component: AIExplorerMockup, title: 'Files — AI Workspace' },

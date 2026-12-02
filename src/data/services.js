@@ -1,4 +1,4 @@
-import { MonitorSmartphone, Atom, Layers, LayoutDashboard, TrendingUp, AppWindow, PenTool } from 'lucide-react'
+import { MonitorSmartphone, Atom, Layers, LayoutDashboard, TrendingUp, AppWindow, CodeXml, WandSparkles } from 'lucide-react'
 
 export const services = [
   {
@@ -32,8 +32,13 @@ export const services = [
     description: 'Desktop-style interfaces, file management systems and complex application experiences.',
   },
   {
-    icon: PenTool,
-    title: 'UI / UX',
-    description: 'Clean user flows, component systems and responsive interface design.',
+    icon: CodeXml,
+    title: 'Full Stack Development',
+    description: 'Web applications that connect responsive React or Angular interfaces with backend APIs.',
+  },
+  {
+    icon: WandSparkles,
+    title: 'AI Prompt Engineering',
+    description: 'I write and refine prompts to build web apps and prototypes with AI tools. I’ve also used AI tools to build a chatbot.',
   },
 ]

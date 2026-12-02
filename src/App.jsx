@@ -1,3 +1,4 @@
+import { MessageCircle, Phone } from 'lucide-react'
 import Navbar from './components/layout/Navbar'
 import Footer from './components/layout/Footer'
 import Hero from './sections/Hero'
@@ -10,8 +11,9 @@ import Principles from './sections/Principles'
 import Services from './sections/Services'
 import Process from './sections/Process'
 import WhyMe from './sections/WhyMe'
-import Testimonials from './sections/Testimonials'
+import WorkHighlights from './sections/WorkHighlights'
 import Contact from './sections/Contact'
+import { profile } from './data/profile'
 
 export default function App() {
   return (
@@ -34,10 +36,21 @@ export default function App() {
         <Services />
         <Process />
         <WhyMe />
-        <Testimonials />
+        <WorkHighlights />
         <Contact />
       </main>
       <Footer />
+      <a
+        href={profile.whatsappUrl}
+        target="_blank"
+        rel="noreferrer"
+        aria-label="Chat on WhatsApp"
+        title="Chat on WhatsApp"
+        className="fixed right-4 bottom-[calc(1rem+env(safe-area-inset-bottom))] z-40 grid h-14 w-14 place-items-center rounded-full bg-[#087e4f] text-white shadow-lg transition-colors hover:bg-[#076941] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:right-6"
+      >
+        <MessageCircle size={32} strokeWidth={1.8} aria-hidden="true" />
+        <Phone size={14} strokeWidth={2.3} aria-hidden="true" className="absolute" />
+      </a>
     </>
   )
 }

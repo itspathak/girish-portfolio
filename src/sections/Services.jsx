@@ -15,7 +15,7 @@ export default function Services() {
 
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {services.map((service, i) => (
-            <Reveal key={service.title} delay={(i % 3) * 0.07} className={i === services.length - 1 ? 'sm:col-span-2 lg:col-span-1' : ''}>
+            <Reveal key={service.title} delay={(i % 3) * 0.07}>
               <a
                 href="#contact"
                 className="card card-hover group flex h-full flex-col p-7"

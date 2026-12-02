@@ -1,13 +1,14 @@
 import { useRef } from 'react'
 import { motion } from 'framer-motion'
-import { ArrowRight, Atom, Download, LayoutPanelTop, MessagesSquare, Sparkles } from 'lucide-react'
+import { ArrowRight, Atom, Download, LayoutPanelTop, MessagesSquare, Sparkles, WandSparkles } from 'lucide-react'
 import { profile } from '../data/profile'
 import HeroVisual from '../components/visuals/HeroVisual'
 
 const badges = [
-  { icon: Sparkles, label: '5+ Years Experience' },
-  { icon: Atom, label: 'React · Angular · UI/UX' },
+  { icon: Sparkles, label: '6 Years Experience' },
+  { icon: Atom, label: 'React · Angular' },
   { icon: LayoutPanelTop, label: 'Web & Application Design' },
+  { icon: WandSparkles, label: 'AI Prompt Engineer' },
 ]
 
 const fadeUp = {
@@ -96,8 +97,8 @@ export default function Hero() {
             animate="show"
             custom={3}
           >
-            I create modern, scalable and high-performance digital experiences using React, Angular and modern
-            frontend technologies — from marketing sites to trading platforms and enterprise dashboards.
+            I build full-stack web projects with React, Angular and API integrations, from business dashboards to
+            enterprise applications.
           </motion.p>
 
           <motion.div
@@ -119,6 +120,7 @@ export default function Hero() {
 
           <motion.a
             href={profile.resumeUrl}
+            download
             className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-mist-400 underline decoration-white/20 underline-offset-8 transition-colors hover:text-brand-300 hover:decoration-brand-400/50"
             variants={fadeUp}
             initial="hidden"

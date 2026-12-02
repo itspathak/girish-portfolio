@@ -1,7 +1,7 @@
 export const clientProjects = [
   {
     id: 'metizsoft',
-    index: '06',
+    index: '08',
     title: 'Metizsoft Inc — Corporate Website',
     category: 'Web Design · Frontend Development',
     description:
@@ -41,7 +41,7 @@ export const clientProjects = [
   },
   {
     id: 'disputifier',
-    index: '07',
+    index: '09',
     title: 'Disputifier — Chargeback Admin UI',
     category: 'SaaS · Admin Dashboard',
     description:
@@ -82,7 +82,7 @@ export const clientProjects = [
   },
   {
     id: 'roker',
-    index: '08',
+    index: '10',
     title: 'Roker Inc — Smart Parking Admin Panel',
     category: 'Enterprise Admin · IoT Platform',
     description:

@@ -24,7 +24,7 @@ export default function ClientWork() {
         <div className="space-y-8">
           {clientProjects.map((project, i) => (
             <Reveal key={project.id}>
-              <article className="card card-hover group grid items-center gap-7 overflow-hidden p-6 sm:p-8 lg:grid-cols-[0.95fr_1.05fr] lg:gap-10">
+              <article id={`project-${project.id}`} className="card card-hover group grid scroll-mt-24 items-center gap-7 overflow-hidden p-6 sm:p-8 lg:grid-cols-[0.95fr_1.05fr] lg:gap-10">
                 <div className={i % 2 === 1 ? 'lg:order-2' : ''}>
                   <div
                     role="button"

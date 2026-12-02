@@ -1,4 +1,4 @@
-import { Clock, Atom, Layers, Database, PenTool, AppWindow } from 'lucide-react'
+import { Clock, Atom, Layers, Database, CodeXml, AppWindow } from 'lucide-react'
 import SectionHeader from '../components/ui/SectionHeader'
 import Reveal from '../components/ui/Reveal'
 
@@ -13,11 +13,11 @@ const domains = [
 ]
 
 const capabilities = [
-  { icon: Clock, value: '5+ Years', label: 'Hands-on experience' },
+  { icon: Clock, value: '6 Years', label: 'Hands-on experience' },
   { icon: Atom, value: 'React', label: 'Component-driven frontends' },
   { icon: Layers, value: 'Angular', label: 'Enterprise-grade SPAs' },
   { icon: Database, value: '.NET', label: 'Project exposure (AI-assisted builds)' },
-  { icon: PenTool, value: 'UI / UX', label: 'Design-led development' },
+  { icon: CodeXml, value: 'Full Stack', label: 'Web apps & API integration' },
   { icon: AppWindow, value: 'Complex Apps', label: 'Dashboards & desktop-style UI' },
 ]
 
@@ -27,7 +27,7 @@ export default function About() {
       <div className="container-x">
         <SectionHeader
           eyebrow="About Me"
-          title="More Than Just a Frontend Developer."
+          title="Full Stack Development, from Interface to API."
         />
 
         <div className="grid gap-12 lg:grid-cols-[1.1fr_1fr] lg:gap-16">
@@ -36,7 +36,7 @@ export default function About() {
               <p>
                 I specialize in designing and developing modern interfaces for complex applications — the kind of
                 software where information density, workflow clarity and visual polish all have to coexist. Over the
-                past five-plus years I have moved from building responsive websites to shaping entire application
+                past six years I have moved from building responsive websites to shaping entire application
                 experiences.
               </p>
               <p>
@@ -45,9 +45,7 @@ export default function About() {
                 different about how people actually use software under real conditions.
               </p>
               <p>
-                What sets my work apart is not only writing clean frontend code — it is understanding the product
-                behind it: the user flow, the usability constraints and the visual experience that makes complex
-                systems feel effortless. I design with intent, then build with precision.
+                I start with the user's workflow and carry it through the interface, API integrations and responsive layouts so the finished product is easy to use.
               </p>
             </div>
 

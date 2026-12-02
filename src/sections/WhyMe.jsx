@@ -3,8 +3,8 @@ import SectionHeader from '../components/ui/SectionHeader'
 import Reveal from '../components/ui/Reveal'
 
 const strengths = [
-  '5+ years of frontend experience',
-  'Strong UI / UX understanding',
+  '6 years of web development experience',
+  'Full-stack development',
   'React and Angular experience',
   'Complex application experience',
   'Enterprise application experience',
@@ -25,7 +25,7 @@ export default function WhyMe() {
           <Reveal>
             <p className="text-base leading-relaxed text-mist-400">
               I am not the cheapest option — I am the one who asks the right questions before writing code. With
-              five-plus years across websites, dashboards, trading platforms and desktop-style applications, I bring
+              six years across websites, dashboards, trading platforms and desktop-style applications, I bring
               pattern recognition that only comes from shipping complex software.
             </p>
             <p className="mt-4 text-base leading-relaxed text-mist-400">

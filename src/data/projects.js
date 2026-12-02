@@ -1,7 +1,40 @@
 export const projects = [
   {
-    id: 'chainforge',
+    id: 'shopify-mobile-storefront',
     index: '01',
+    title: 'Shopify Mobile Storefront with AI Chatbot',
+    category: 'Mobile Commerce',
+    description:
+      'A React Native shopping app connected to a Shopify store. Customers can sign in, browse the Shopify catalog, chat with an in-app assistant and place orders that appear in Shopify Admin.',
+    tech: ['React Native', 'Shopify', 'Authentication', 'AI-Assisted Development'],
+    features: [
+      'Shopify catalog in the mobile app',
+      'Purchases appear in Shopify Admin',
+      'Shopify Admin updates reflect in the app',
+      'Customer sign-in and in-app chatbot',
+    ],
+    mockup: 'shopifyMobile',
+    details: {
+      problem:
+        'A mobile storefront needs to stay current with the same catalog and order records a merchant already manages in Shopify.',
+      solution:
+        'Shopify powers the catalog and order flow. The mobile app reads product data from the connected store, reflects catalog changes made in Shopify Admin and sends completed purchases into Shopify as orders.',
+      contribution:
+        'I built the React Native storefront, connected it to Shopify and implemented customer authentication. I used AI tools to build the in-app chatbot.',
+      ux: [
+        'Browse products from the connected Shopify store on mobile',
+        'Sign in and access the chatbot within the app',
+        'Complete purchases that merchants can manage in Shopify Admin',
+      ],
+      challenges:
+        'Keeping the mobile catalog aligned with Shopify Admin changes and making sure purchases reach the merchant’s existing order workflow.',
+      outcome:
+        'A working mobile storefront that lets customers shop in the app while merchants manage products and orders in Shopify Admin.',
+    },
+  },
+  {
+    id: 'chainforge',
+    index: '02',
     title: 'ChainForge — Paper Trading Platform',
     category: 'Trading Application',
     description:
@@ -40,7 +73,7 @@ export const projects = [
   },
   {
     id: 'file-explorer',
-    index: '02',
+    index: '03',
     title: 'Windows-Style File Explorer',
     category: 'Desktop UI Concept · File Management',
     description:
@@ -81,7 +114,7 @@ export const projects = [
   },
   {
     id: 'ai-explorer',
-    index: '03',
+    index: '04',
     title: 'AI-Assisted File Explorer',
     category: 'AI + Application UI',
     description:
@@ -122,7 +155,7 @@ export const projects = [
   },
   {
     id: 'enterprise-dashboard',
-    index: '04',
+    index: '05',
     title: 'Enterprise Dashboard',
     category: 'Business Application',
     description:
@@ -163,7 +196,7 @@ export const projects = [
   },
   {
     id: 'modern-web-app',
-    index: '05',
+    index: '06',
     title: 'Modern Web Application',
     category: 'Frontend Development',
     description:
@@ -198,6 +231,39 @@ export const projects = [
         'Forms with async validation and dependent fields required a robust, reusable validation strategy rather than per-screen logic.',
       outcome:
         'A maintainable foundation that teams can extend feature by feature without design drift.',
+    },
+  },
+  {
+    id: 'website-ai-chatbot',
+    index: '07',
+    title: 'Embeddable AI Website Assistant',
+    category: 'AI Chatbot · Website Widget',
+    description:
+      'A chatbot platform that lets website owners verify their domain, install a chat widget with a generated script and give visitors an AI assistant that answers questions about their website.',
+    tech: ['AI Chatbot', 'Authentication', 'Domain Verification', 'Embeddable Widget'],
+    features: [
+      'Sign in to the chatbot dashboard',
+      'Add and verify your website domain',
+      'Install the widget with a generated script',
+      'Get answers based on website content',
+    ],
+    mockup: 'websiteAssistant',
+    details: {
+      problem:
+        'Visitors often have questions that span several pages. Website owners need a way to answer those questions directly on their site.',
+      solution:
+        'Owners sign in to the dashboard, add their website domain and verify it in the installation flow. The dashboard generates a script that they add to their website to display the chat widget.',
+      contribution:
+        'I built the dashboard, domain verification flow, script generation and embeddable widget. I also built the assistant to answer visitor questions using information from the connected website.',
+      ux: [
+        'A dashboard for domain setup and installation',
+        'A copyable script for adding the widget',
+        'A chat panel visitors can open while browsing the site',
+      ],
+      challenges:
+        'The setup had to connect each verified domain to its own widget and keep visitor answers relevant to that site’s content.',
+      outcome:
+        'Website owners can add a site-specific AI assistant that visitors can use directly on their website.',
     },
   },
 ]
